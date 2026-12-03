@@ -11,7 +11,7 @@ function convertMoney(amount, moneyCurrency, targetCurrency) {
   const convertFrom = rates[moneyCurrency];
   const convertTo = rates[targetCurrency];
 
-  if (from === undefined || to === undefined) {
+  if (convertFrom === undefined || convertTo === undefined) {
     return null;
   }
 
