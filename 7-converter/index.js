@@ -16,5 +16,5 @@ function convertMoney(amount, moneyCurrency, targetCurrency) {
   }
 
   const inRubles = amount * convertFrom;
-  return Math.round(inRubles * 100) / 100;
+  return Math.round((inRubles / convertTo) * 100) / 100;
 }
